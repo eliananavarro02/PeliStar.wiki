@@ -2,8 +2,8 @@
 
 | Identificación | Nombre corto             | Descripción                                                                                   | Rol |
 |----------------|--------------------------|-----------------------------------------------------------------------------------------------|------|
-| HU001          | Registrar título         | Como usuario, quiero agregar películas o series con su título, género, estado y favorito, para organizar mi catálogo personal. | @eliana|
-| HU002          | Buscar contenido         | Como usuario, quiero buscar títulos por su nombre, para encontrarlos rápidamente dentro de mi colección. | @eliana|
-| HU003          | Filtrar catálogo         | Como usuario, quiero filtrar las películas o series por género o estado, para explorar contenido según mis preferencias. | @eliana|
-| HU004          | Marcar como favorito     | Como usuario, quiero marcar ciertos títulos como favoritos, para acceder más fácilmente a los que más disfruto. | @eliana|
-| HU005          | Editar y eliminar título | Como usuario, quiero editar o eliminar películas o series del sistema, para corregir errores o mantener mi lista actualizada. | @eliana|
+| HU001          | Registrar título         | Como usuario, quiero agregar películas o series con su título, género, estado y favorito, para organizar mi catálogo personal. |  @eliana|
+| HU002          | Buscar contenido         | Como usuario, quiero buscar títulos por su nombre, para encontrarlos rápidamente dentro de mi colección. |         @eliana|
+| HU003          | Filtrar catálogo         | Como usuario, quiero filtrar las películas o series por género o estado, para explorar contenido según mis preferencias.    | @eliana|
+| HU004          | Marcar como favorito     | Como usuario, quiero marcar ciertos títulos como favoritos, para acceder más fácilmente a los que más disfruto.   | @eliana|
+| HU005          | Editar y eliminar título | Como usuario, quiero editar o eliminar películas o series del sistema, para corregir errores o mantener mi lista actualizada.  |  @eliana|
