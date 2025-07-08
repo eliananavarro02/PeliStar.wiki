@@ -1,11 +1,12 @@
-## Proyecto MISW4101-202414-Grupo041
+Welcome to the PeliStar 
+## Proyecto de aula PeliStar - VACACIONAL PROGRAMACION 3/C#
 ### Integrantes
 
-|NOMBRE                   |CORREO                         |
-|-------------------------|-------------------------------|
-|Ronald Carrascal Carreazo|r.carrascalc@uniandes.edu.co   |
-|Calletana López Baleta   |c.lopezb2@uniandes.edu.co      |
-
+|NOMBRE                 |ROL SCRUM    |CORREO                        |
+|-----------------------|-------------|------------------------------|
+|Anabel Cadena Torres   |Product Owner|torrescadenaanabel@gmail.com  |
+|Manuel Castro Tocora   |Scrum Master |mdavidcastro@unicesar.edu.co  |
+|Eliana Navarro Valdez  |Developers   |elianacnavarrov3112@gmail.com |
 
 ### Feedback semana 5
 
